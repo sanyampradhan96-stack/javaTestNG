@@ -1,0 +1,5 @@
+username,password,case
+,,b
+testmorning,test123,p
+testmorning,test12,n
+test,wrongpassword,n
